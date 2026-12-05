@@ -1,0 +1,9 @@
+venv/
+buildenv/
+build/
+dist/
+__pycache__/
+selftest.txt
+out/
+CaseStudio.spec
+NOTES_windows_no_3d.md

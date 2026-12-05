@@ -59,6 +59,25 @@ CaseStudio --browser                                   # open the interface in y
 
 On a computer without a working 3D graphics driver (for example, a virtual machine), the app opens its interface in your web browser instead. Keep the app's window open while you use it, and close it to quit.
 
+## Build from source
+
+Python 3.12 is required. Versions are pinned in `requirements.txt` and `requirements-build.txt`.
+PyInstaller cannot cross-compile: build Windows on Windows and Linux on Linux. See [BUILDING.md](BUILDING.md).
+
+- Linux: `sudo apt install python3.12-venv`, then `./build_linux.sh`. Result: `dist/CaseStudio/CaseStudio`
+- Windows: run `build_windows.bat`. Result: `dist\CaseStudio\CaseStudio.exe`
+- Both scripts must end with `SELFTEST PASSED`.
+- To run from source without building: `./run.sh` (Linux) or `run.bat` (Windows) opens the app in your browser.
+
+## Files
+
+- `case_cq.py`: the CadQuery geometry
+- `engine_door.py`: maps the sliders to the geometry
+- `app.py`: the local server
+- `ui.py`: the page
+- `desktop.py`: the app window
+- `engine.py`: the earlier engine without the door, kept but not used
+
 ## License
 
 GNU General Public License v3.0. See [LICENSE](LICENSE).
