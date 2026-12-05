@@ -12,3 +12,6 @@ for name in ('matplotlib', 'scipy', 'skimage', 'numba', 'llvmlite', 'trame', 'tk
              'cadquery.vis', 'PIL'):
     args += ['--exclude-module', name]
 PyInstaller.__main__.run(args + ['desktop.py'])
+
+import make_notices  # noqa: E402  (writes LICENSE.txt and THIRD_PARTY_LICENSES.txt into dist/CaseStudio)
+make_notices.main()

@@ -77,6 +77,7 @@ PyInstaller cannot cross-compile: build Windows on Windows and Linux on Linux. S
 - `ui.py`: the page
 - `desktop.py`: the app window
 - `engine.py`: the earlier engine without the door, kept but not used
+- `make_notices.py`: writes the licence files into the build (run by `casestudio.spec.py`)
 
 ## Credits
 
@@ -84,4 +85,10 @@ Developed by N3rdB01 with AI assistance (Claude).
 
 ## License
 
-GNU General Public License v3.0. See [LICENSE](LICENSE).
+Case Studio is free software: you can redistribute it and/or modify it under the terms of the
+GNU General Public License as published by the Free Software Foundation, either version 3 of the License,
+or (at your option) any later version (GPL-3.0-or-later). See [LICENSE](LICENSE).
+
+Case Studio uses [Open CASCADE Technology](https://dev.opencascade.org/) (through CadQuery and OCP) for its
+geometry, and Qt for its window. The downloads include `LICENSE.txt` and `THIRD_PARTY_LICENSES.txt`, which
+list every bundled component and its licence. The texts used for them are in [licenses/](licenses/).

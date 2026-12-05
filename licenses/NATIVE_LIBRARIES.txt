@@ -1,0 +1,41 @@
+Native libraries bundled with Case Studio
+=========================================
+
+Besides the Python packages listed with their own licence texts, the app folder contains these compiled
+libraries. The exact set differs slightly between the Windows and Linux builds. Each is used under the
+licence shown. Full texts of the GPL, LGPL 2.1 and LGPL 3.0 are included in this file set, and the
+source code for each library is available at the address given.
+
+Component                         Licence (as used here)                         Source
+--------------------------------  ---------------------------------------------  -------------------------------------------------
+Python 3.12 interpreter           PSF License 2.0 (text included)                https://www.python.org/downloads/source/
+Qt 6.12 (via PySide6/shiboken6)   LGPL-3.0                                       https://download.qt.io/official_releases/qt/
+                                                                                 https://code.qt.io/cgit/pyside/pyside-setup.git
+Qt WebEngine (Chromium inside)    LGPL-3.0; Chromium: BSD-3-Clause plus many     https://code.qt.io/cgit/qt/qtwebengine.git
+                                  third-party licences, listed at                https://doc.qt.io/qt-6/qtwebengine-licensing.html
+Open CASCADE Technology 7.9.3     LGPL-2.1 with Open CASCADE exception 1.0       https://github.com/Open-Cascade-SAS/OCCT
+                                  (texts included)
+FreeImage 3.18                    GPL-3.0 (FreeImage is dual-licensed under      https://freeimage.sourceforge.io/
+                                  FIPL 1.0 or GPL-2.0/GPL-3.0)
+OpenEXR / IlmBase 2.3             BSD-3-Clause                                   https://github.com/AcademySoftwareFoundation/openexr
+libtiff                           libtiff licence (permissive, MIT-style)        https://gitlab.com/libtiff/libtiff
+libjpeg-turbo                     IJG licence, BSD-3-Clause, zlib                https://github.com/libjpeg-turbo/libjpeg-turbo
+libpng                            libpng licence (permissive)                    https://github.com/pnggroup/libpng
+libwebp                           BSD-3-Clause                                   https://chromium.googlesource.com/webm/libwebp
+FreeType                          FreeType Licence (FTL)                         https://freetype.org/
+OpenJPEG                          BSD-2-Clause                                   https://github.com/uclouvain/openjpeg
+Little CMS 2                      MIT                                            https://github.com/mm2/Little-CMS
+jxrlib (JPEG XR)                  BSD-2-Clause                                   https://github.com/4creators/jxrlib
+JBIG-KIT                          GPL-2.0-or-later                               https://www.cl.cam.ac.uk/~mgk25/jbigkit/
+LibRaw                            LGPL-2.1 (dual-licensed LGPL-2.1 / CDDL-1.0)   https://github.com/LibRaw/LibRaw
+XZ Utils (liblzma)                0BSD / public domain                           https://tukaani.org/xz/
+Fontconfig                        MIT-style (HPND)                               https://gitlab.freedesktop.org/fontconfig/fontconfig
+GCC OpenMP runtime (libgomp)      GPL-3.0 with GCC Runtime Library Exception     https://gcc.gnu.org/
+OpenBLAS and gfortran runtime     BSD-3-Clause; GPL-3.0 with GCC Runtime         see the NumPy licence text below
+(inside NumPy)                    Library Exception
+
+On Linux, the image libraries inside the OCP package are the Ubuntu 20.04 builds; their exact versions are
+listed in the package's software bill of materials, and their source is in the matching Ubuntu source
+packages (https://packages.ubuntu.com/focal/).
+
+Case Studio uses Open CASCADE Technology (https://dev.opencascade.org/) for its geometry.
