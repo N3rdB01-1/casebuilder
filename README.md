@@ -78,6 +78,10 @@ PyInstaller cannot cross-compile: build Windows on Windows and Linux on Linux. S
 - `desktop.py`: the app window
 - `engine.py`: the earlier engine without the door, kept but not used
 
+## Credits
+
+Developed by N3rdB01 with AI assistance (Claude).
+
 ## License
 
 GNU General Public License v3.0. See [LICENSE](LICENSE).
